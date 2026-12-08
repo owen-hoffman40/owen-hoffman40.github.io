@@ -23,8 +23,8 @@ nav_order: 3
     <article class="project-feature">
       <div class="project-feature__content">
         <p class="eyebrow">Human-centered AI</p>
-        <h2>Privacy Navigator</h2>
-        <p>Built an LLM-assisted pipeline that extracts and scores website privacy disclosures, identifies contact channels, and translates policy language into concrete actions people can take to improve their privacy.</p>
+        <h2>LLM-Assisted Privacy Tools</h2>
+        <p>Developed an LLM-assisted system to help users better understand online privacy practices and make informed decisions about their personal data.</p>
         <ul class="tag-list"><li>LLMs</li><li>Web extraction</li><li>Interface design</li><li>Evaluation</li></ul>
       </div>
     </article>

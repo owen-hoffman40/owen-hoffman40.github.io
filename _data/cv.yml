@@ -40,7 +40,7 @@ cv:
         end_date: 2026
         summary: Human-centered AI safety research with Prof. Sukrit Venkatagiri.
         highlights:
-          - Built Privacy Navigator, an LLM-assisted pipeline that extracts and scores privacy disclosures and identifies actionable privacy steps for users.
+          - Built an LLM-assisted pipeline that extracts and scores privacy disclosures and identifies actionable privacy steps for users.
           - Designed and implemented ScamPilot, an adaptive LLM-agent system for interactive scam-prevention education.
           - Developed controlled prompting and experimental pipelines, led a user study, and implemented statistical analyses of scam recognition, response efficacy, and self-efficacy.
           - "Outcome: First-author paper published at ACM CHI 2026 and position paper accepted at the ACM CUI Personas Workshop 2025."
